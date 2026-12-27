@@ -21,7 +21,7 @@ I am Technical Coordinator of the Technical Council, and co-taught SC 428, a sho
 
 ### For fun
 
-Competitive programming (Codeforces Expert, peak 1746) and math contests.
+Soccer, competitive programming (Codeforces Expert, peak 1641) and math contests.
 
 <p>
 <a href="https://www.kalpshah.in"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-website-dark.svg"><img alt="Website" src="assets/link-website-light.svg" height="40"></picture></a>
